@@ -171,6 +171,15 @@
     "developer": "@nimiq"
   },
   {
+    "name": "ChainTracer",
+    "description": "Explore blocks and transactions, trace NIM between addresses, and verify staking pool payouts.",
+    "link": "https://chaintracer.app/",
+    "type": "Insights",
+    "logo": "./assets/chaintracer.svg",
+    "screenshot": "",
+    "developer": "@nimiq"
+  },
+  {
     "name": "Nim Stalker",
     "description": "A blockchain transaction graph visualizer. Search any address and discover the web of transactions.",
     "link": "https://nimstalker.com",
