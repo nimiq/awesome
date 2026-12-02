@@ -132,6 +132,17 @@
     "featured": false
   },
   {
+    "name": "NimBill",
+    "url": "https://nimbill.mblob.me",
+    "type": "nimiq",
+    "category": "Productivity",
+    "description": "Invoice clients in your own currency and get paid in NIM or USDT, wallet to wallet. Share one link or QR code; every payment is verified on-chain before it is marked paid.",
+    "logo": "./assets/mini-apps/emmanuelmelvin-nimbill.svg",
+    "source": "https://github.com/Emmanuelmelvin/nimbill",
+    "developer": "@Emmanuelmelvin",
+    "featured": false
+  },
+  {
     "name": "NimBooks",
     "url": "https://nimbooks.subimpact.net",
     "type": "nimiq",
