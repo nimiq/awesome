@@ -1,16 +1,16 @@
 {
   "nimiq": [
     {
-      "name": "Nimtris",
-      "url": "https://nimtris.com",
+      "name": "SwapSpace",
+      "url": "https://swapspace.nimpay.app/",
       "type": "nimiq",
-      "category": "Games",
-      "description": "Block puzzle game that rewards your high scores with NIM while playing",
-      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/eligioo-nimtris.svg",
-      "source": "https://github.com/eligioo/nimtris",
-      "developer": "@Eligioo",
+      "category": "Marketplaces",
+      "description": "Swap NIM and USDT with almost any coin, comparing offers from SwapSpace's exchange partners, right in Nimiq Pay",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/nimiq-swapspace.svg",
+      "source": null,
+      "developer": "@nimiq",
       "featured": true,
-      "slug": "nimtris"
+      "slug": "swapspace"
     },
     {
       "name": "AbaPay",
@@ -23,6 +23,18 @@
       "developer": "@investorphem",
       "featured": false,
       "slug": "abapay"
+    },
+    {
+      "name": "CediNest",
+      "url": "https://cedinest.vercel.app",
+      "type": "nimiq",
+      "category": "Earning",
+      "description": "Save USDT in Aave on Polygon and see every balance, goal and gain in Ghana cedis. Stamp a saving whenever you can, pay a tiny NIM fee, and watch your monthly stamp card fill up.",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/rofyray-cedinest.svg",
+      "source": "https://github.com/rofyray/cedinest",
+      "developer": "@rofyray",
+      "featured": false,
+      "slug": "cedinest"
     },
     {
       "name": "Cinima",
@@ -49,6 +61,42 @@
       "slug": "darkfall"
     },
     {
+      "name": "Ferry",
+      "url": "https://ferry-beta.vercel.app",
+      "type": "nimiq",
+      "category": "On-chain services",
+      "description": "Cash out NIM or USDT to banks, mobile money and airtime in 13 countries. Compare offers, approve once, and see the receipt when it lands.",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/manuel-dev01-ferry.svg",
+      "source": "https://github.com/Manuel-dev01/ferry",
+      "developer": "@Manuel-dev01",
+      "featured": false,
+      "slug": "ferry"
+    },
+    {
+      "name": "Hive",
+      "url": "https://hive.heylogram.com",
+      "type": "nimiq",
+      "category": "Creator tools",
+      "description": "Every name registered on Pigeon gets a cell: publish your site or app, sign its settings with your wallet, see who visits and take NIM tips straight to your wallet.",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/jakalijey-hive.svg",
+      "source": "https://github.com/jakalijey/pigeon/tree/main/hive",
+      "developer": "@jakalijey",
+      "featured": false,
+      "slug": "hive"
+    },
+    {
+      "name": "Kittora",
+      "url": "https://kittora.xyz",
+      "type": "nimiq",
+      "category": "Earning",
+      "description": "Save in USDT that earns and run esusu/ajo savings groups: shares, loans with guarantors, a social fund and Share-Out, with no gas fees",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/stella112-kittora.svg",
+      "source": "https://github.com/Stella112/kittora",
+      "developer": "@Stella112",
+      "featured": false,
+      "slug": "kittora"
+    },
+    {
       "name": "Knock",
       "url": "https://knockchat.org",
       "type": "nimiq",
@@ -59,6 +107,18 @@
       "developer": "@kaichaosun",
       "featured": false,
       "slug": "knock"
+    },
+    {
+      "name": "Lemur Blocks",
+      "url": "https://lemurblocks.heylogram.com",
+      "type": "nimiq",
+      "category": "Games",
+      "description": "A pixel lemur climbs from the forest through the ages and eight planets to the top of the world. Mine ore, craft armor, climb the leaderboard and buy looks or extra ore with NIM.",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/jakalijey-lemur-blocks.svg",
+      "source": null,
+      "developer": "@jakalijey",
+      "featured": false,
+      "slug": "lemur-blocks"
     },
     {
       "name": "NimBooks",
@@ -97,12 +157,24 @@
       "slug": "nimjump"
     },
     {
+      "name": "NimPoint",
+      "url": "https://nimpoint.vercel.app",
+      "type": "nimiq",
+      "category": "On-chain services",
+      "description": "Every POS stand, a NIM cash point. Cash out NIM to any Nigerian bank or as cash from a local agent, and top up the same way. Verified on-chain.",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/opeblow-nimpoint.svg",
+      "source": "https://github.com/opeblow/NIMPOINT",
+      "developer": "@opeblow",
+      "featured": false,
+      "slug": "nimpoint"
+    },
+    {
       "name": "NimShop",
       "url": "https://shop.nimiqbase.com",
       "type": "nimiq",
       "category": "Shopping & deals",
       "description": "Gift cards, eSIMs and mobile top-ups. Pay inside Nimiq Pay with NIM or USDT.",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/emrealt34-nimshop.svg",
       "source": "https://github.com/emrealt34/nimiqshop",
       "developer": "@emrealt34",
       "featured": false,
@@ -121,6 +193,18 @@
       "slug": "nimstamp"
     },
     {
+      "name": "Nimtris",
+      "url": "https://nimtris.com",
+      "type": "nimiq",
+      "category": "Games",
+      "description": "Block puzzle game that rewards your high scores with NIM while playing",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/eligioo-nimtris.svg",
+      "source": "https://github.com/eligioo/nimtris",
+      "developer": "@Eligioo",
+      "featured": false,
+      "slug": "nimtris"
+    },
+    {
       "name": "PACT",
       "url": "https://pact-nimiq.vercel.app",
       "type": "nimiq",
@@ -133,6 +217,18 @@
       "slug": "pact"
     },
     {
+      "name": "Pigeon",
+      "url": "https://pigeon.heylogram.com",
+      "type": "nimiq",
+      "category": "On-chain services",
+      "description": "Pay anyone on Nimiq by name. Send, request and split NIM with .nim names; every person shows with their Identicon and fake links are blocked.",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/jakalijey-pigeon.svg",
+      "source": "https://github.com/jakalijey/pigeon",
+      "developer": "@jakalijey",
+      "featured": false,
+      "slug": "pigeon"
+    },
+    {
       "name": "PlayNimiq",
       "url": "https://playnimiq.com/",
       "type": "nimiq",
@@ -143,6 +239,18 @@
       "developer": "@maestroi",
       "featured": false,
       "slug": "playnimiq"
+    },
+    {
+      "name": "Ponte",
+      "url": "https://tryponte.xyz",
+      "type": "nimiq",
+      "category": "On-chain services",
+      "description": "Swap, spend and cash out NIM inside Nimiq Pay: Nigerian bills, airtime and data, European eSIMs, gasless NIM ⇄ USDT swaps, QR payments and P2P cash-out. For Nigeria, Europe and in between.",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/mrnetwork0001-ponte.svg",
+      "source": "https://github.com/mrnetwork0001/Ponte",
+      "developer": "@mrnetwork0001",
+      "featured": false,
+      "slug": "ponte"
     },
     {
       "name": "PROOF",
@@ -167,18 +275,6 @@
       "developer": "@Harshyadav442277",
       "featured": false,
       "slug": "rewind"
-    },
-    {
-      "name": "SwapSpace",
-      "url": "https://swapspace.nimpay.app/",
-      "type": "nimiq",
-      "category": "Marketplaces",
-      "description": "Swap NIM and USDT with almost any coin, comparing offers from SwapSpace's exchange partners, right in Nimiq Pay",
-      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/nimiq-swapspace.svg",
-      "source": null,
-      "developer": "@nimiq",
-      "featured": false,
-      "slug": "swapspace"
     }
   ],
   "evm": [
@@ -229,6 +325,18 @@
       "developer": null,
       "featured": false,
       "slug": "dappradar"
+    },
+    {
+      "name": "Jumpa",
+      "url": "https://usejumpa.com/nimiq",
+      "type": "evm",
+      "category": "On-chain services",
+      "description": "Cash out USDT to any Nigerian bank, top up USDT with Naira, and buy airtime and data, or just ask the chat. Gasless, no sign-up, right in Nimiq Pay.",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/martinvibes-jumpa.svg",
+      "source": "https://github.com/official-jumpa/jumpa-web-app",
+      "developer": "@martinvibes",
+      "featured": false,
+      "slug": "jumpa"
     },
     {
       "name": "OpenSea",

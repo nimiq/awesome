@@ -190,6 +190,16 @@
     "slug": "nimiq-fm"
   },
   {
+    "name": "ChainTracer",
+    "description": "Explore blocks and transactions, trace NIM between addresses, and verify staking pool payouts.",
+    "link": "https://chaintracer.app/",
+    "type": "Insights",
+    "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/chaintracer.svg",
+    "screenshot": "",
+    "developer": "@nimiq",
+    "slug": "chaintracer"
+  },
+  {
     "name": "Nim Stalker",
     "description": "A blockchain transaction graph visualizer. Search any address and discover the web of transactions.",
     "link": "https://nimstalker.com",

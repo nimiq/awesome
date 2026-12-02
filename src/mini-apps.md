@@ -4,9 +4,10 @@
 
 #### Games
 
-- ⭐ [Nimtris](https://nimtris.com) ([Source](https://github.com/eligioo/nimtris)) ([@Eligioo](https://github.com/Eligioo)): Block puzzle game that rewards your high scores with NIM while playing
 - [Darkfall](https://darkfall.subimpact.net) ([@subimpact](https://github.com/subimpact)): Pixel action RPG: 3 classes, 8 deep dungeons and an endless abyss, random loot, a player-run NIM marketplace, daily trials and a weekly race.
+- [Lemur Blocks](https://lemurblocks.heylogram.com) ([@jakalijey](https://github.com/jakalijey)): A pixel lemur climbs from the forest through the ages and eight planets to the top of the world. Mine ore, craft armor, climb the leaderboard and buy looks or extra ore with NIM.
 - [NimJump](https://nimjump.zetashare.com) ([Source](https://github.com/nimjump/game)) ([@emrealt34](https://github.com/emrealt34)): Earn Nimiq jump, dodge, and climb as high as you can with tap or gyro-tilt controls.
+- [Nimtris](https://nimtris.com) ([Source](https://github.com/eligioo/nimtris)) ([@Eligioo](https://github.com/Eligioo)): Block puzzle game that rewards your high scores with NIM while playing
 - [PlayNimiq](https://playnimiq.com/) ([@maestroi](https://github.com/maestroi)): Play skill-based games, compete on global leaderboards, and earn real NIM rewards. Connect your Nimiq wallet and prove your skills.
 
 #### Social
@@ -15,14 +16,23 @@
 - [Knock](https://knockchat.org) ([Source](https://github.com/kaichaosun/knock-chat)) ([@kaichaosun](https://github.com/kaichaosun)): Chat on Nimiq. For friends, family and community - not for spam.
 - [Nimiq Space](https://nimiq.space) ([Source](https://github.com/harlski/nspace)) ([@harlski](https://github.com/harlski)): Social-first multiplayer sandbox, build, create, earn.
 
+#### Earning
+
+- [CediNest](https://cedinest.vercel.app) ([Source](https://github.com/rofyray/cedinest)) ([@rofyray](https://github.com/rofyray)): Save USDT in Aave on Polygon and see every balance, goal and gain in Ghana cedis. Stamp a saving whenever you can, pay a tiny NIM fee, and watch your monthly stamp card fill up.
+- [Kittora](https://kittora.xyz) ([Source](https://github.com/Stella112/kittora)) ([@Stella112](https://github.com/Stella112)): Save in USDT that earns and run esusu/ajo savings groups: shares, loans with guarantors, a social fund and Share-Out, with no gas fees
+
 #### Marketplaces
 
-- [SwapSpace](https://swapspace.nimpay.app/) ([@nimiq](https://github.com/nimiq)): Swap NIM and USDT with almost any coin, comparing offers from SwapSpace's exchange partners, right in Nimiq Pay
+- ⭐ [SwapSpace](https://swapspace.nimpay.app/) ([@nimiq](https://github.com/nimiq)): Swap NIM and USDT with almost any coin, comparing offers from SwapSpace's exchange partners, right in Nimiq Pay
 
 #### Productivity
 
 - [NimBooks](https://nimbooks.subimpact.net) ([Source](https://github.com/subimpact/nimbooks)) ([@subimpact](https://github.com/subimpact)): The books for your Nimiq wallet: balances, history, statements, payment requests, and signed proof-of-payment receipts.
 - [PACT](https://pact-nimiq.vercel.app) ([Source](https://github.com/khaleed0019/pact)) ([@khaleed0019](https://github.com/khaleed0019)): Turn a spoken deal into terms both sides sign with their Nimiq wallet, then track delivery and pay straight from the agreement.
+
+#### Creator tools
+
+- [Hive](https://hive.heylogram.com) ([Source](https://github.com/jakalijey/pigeon/tree/main/hive)) ([@jakalijey](https://github.com/jakalijey)): Every name registered on Pigeon gets a cell: publish your site or app, sign its settings with your wallet, see who visits and take NIM tips straight to your wallet.
 
 #### Education
 
@@ -36,6 +46,10 @@
 #### On-chain services
 
 - [AbaPay](https://nim.abapays.com) ([Source](https://github.com/investorphem/AbaPay)) ([@investorphem](https://github.com/investorphem)): Pay bills with NIM: Nigerian airtime, data, electricity, cable TV, exam PINs and bank transfers, plus phone top-ups in 140+ countries.
+- [Ferry](https://ferry-beta.vercel.app) ([Source](https://github.com/Manuel-dev01/ferry)) ([@Manuel-dev01](https://github.com/Manuel-dev01)): Cash out NIM or USDT to banks, mobile money and airtime in 13 countries. Compare offers, approve once, and see the receipt when it lands.
+- [NimPoint](https://nimpoint.vercel.app) ([Source](https://github.com/opeblow/NIMPOINT)) ([@opeblow](https://github.com/opeblow)): Every POS stand, a NIM cash point. Cash out NIM to any Nigerian bank or as cash from a local agent, and top up the same way. Verified on-chain.
+- [Pigeon](https://pigeon.heylogram.com) ([Source](https://github.com/jakalijey/pigeon)) ([@jakalijey](https://github.com/jakalijey)): Pay anyone on Nimiq by name. Send, request and split NIM with .nim names; every person shows with their Identicon and fake links are blocked.
+- [Ponte](https://tryponte.xyz) ([Source](https://github.com/mrnetwork0001/Ponte)) ([@mrnetwork0001](https://github.com/mrnetwork0001)): Swap, spend and cash out NIM inside Nimiq Pay: Nigerian bills, airtime and data, European eSIMs, gasless NIM ⇄ USDT swaps, QR payments and P2P cash-out. For Nigeria, Europe and in between.
 - [Rewind](https://rewind-rho.vercel.app) ([Source](https://github.com/Harshyadav442277/rewind)) ([@Harshyadav442277](https://github.com/Harshyadav442277)): Refunds for NIM payments. The buyer signs a one-time request in Nimiq Pay, and the payment and refund are both verified on chain. Try it with a 0.01 NIM demo.
 
 ### EVM
@@ -55,3 +69,7 @@
 
 - ⭐ [EVM Mini Wallet](https://evm-mini-wallet.vercel.app) ([Source](https://github.com/Albermonte/evm-mini-wallet)) ([@Albermonte](https://github.com/Albermonte)): Lightweight, mobile-first wallet for sending and receiving tokens across EVM chains
 - [DappRadar](https://dappradar.com): Platform for discovering and tracking decentralized applications across multiple blockchains
+
+#### On-chain services
+
+- [Jumpa](https://usejumpa.com/nimiq) ([Source](https://github.com/official-jumpa/jumpa-web-app)) ([@martinvibes](https://github.com/martinvibes)): Cash out USDT to any Nigerian bank, top up USDT with Naira, and buy airtime and data, or just ask the chat. Gasless, no sign-up, right in Nimiq Pay.
