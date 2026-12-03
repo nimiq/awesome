@@ -5,7 +5,6 @@
 - [Nimiq Pay App](https://nimiq.com/nimiq-pay) ([@nimiq](https://github.com/nimiq)): The Nimiq Wallet has it all. Super easy usability. Own the keys. Connect directly to the blockchain. Buy and sell and much more. Supports Bitcoin and NIM Decentralized
 - [Nimiq Wallet](https://wallet.nimiq.com) ([@nimiq](https://github.com/nimiq)): The Nimiq Wallet has it all. Super easy usability. Own the keys. Connect directly to the blockchain. Buy, sell, and much more. Available without sign-up. Decentralized
 - [Multisig Wallet](https://multisig.nimiq.com) ([@nimiq](https://github.com/nimiq)): Share wallets with family, friends, and business partners
-- [Trust Wallet](https://trustwallet.com/nimiq-wallet) ([@trustwallet](https://github.com/trustwallet)): A wallet app for managing your coins on Android and iOS.
 
 ### Infrastructure
 
@@ -32,6 +31,7 @@
 - [Crypto Map](https://map.nimiq.com) ([@nimiq](https://github.com/nimiq)): Discover the best places to buy with crypto. Find crypto-friendly locations worldwide in our map. Start spending your crypto today!
 - [Staking Calculator](https://www.nimiq.com/staking-calculator) ([@nimiq](https://github.com/nimiq)): Empowered by Albatross, Nimiq's unique Proof-of-Stake algorithm, even small amounts of NIM can generate rewards. Plan ahead for staking and calculate your potential rewards with the Nimiq Staking Calculator.
 - [Nimiq FM](https://nimiq.fm) ([@nimiq](https://github.com/nimiq)): The soundtrack of the Nimiq blockchain. Real-time music generated from validator addresses as blocks are produced.
+- [ChainTracer](https://chaintracer.app/) ([@nimiq](https://github.com/nimiq)): Explore blocks and transactions, trace NIM between addresses, and verify staking pool payouts.
 - [Nim Stalker](https://nimstalker.com) ([@Albermonte](https://github.com/Albermonte)): A blockchain transaction graph visualizer. Search any address and discover the web of transactions.
 
 ### Promotion

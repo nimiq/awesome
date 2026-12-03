@@ -107,6 +107,7 @@
 
 - [Validators Dashboard & API](https://validators-api-mainnet.nuxt.dev) ([Source](https://github.com/nimiq/validators-api)) ([@nimiq](https://github.com/nimiq)): Dashboard and API for monitoring validators
 - [Telegram Bot for Staking Notifications](https://github.com/Albermonte/validator-election-bot) ([Source](https://github.com/Albermonte/validator-election-bot)) ([@albermonte](https://github.com/albermonte)): Sends alerts about validator elections on Telegram
+- [Auto Restake Bot](https://github.com/subimpact/nimiq-restake-bot) ([Source](https://github.com/subimpact/nimiq-restake-bot)) ([@subimpact](https://github.com/subimpact)): Auto-compounder for Nimiq validators: restakes rewards to stakers proportionally, guards funds with a fail-closed sentinel, and ships the node watchdog. Production code powering the ImpactZero 0% fee pool.
 
 ### Node
 
@@ -136,7 +137,6 @@
 - [Nimiq Pay App](https://nimiq.com/nimiq-pay) ([@nimiq](https://github.com/nimiq)): The Nimiq Wallet has it all. Super easy usability. Own the keys. Connect directly to the blockchain. Buy and sell and much more. Supports Bitcoin and NIM Decentralized
 - [Nimiq Wallet](https://wallet.nimiq.com) ([@nimiq](https://github.com/nimiq)): The Nimiq Wallet has it all. Super easy usability. Own the keys. Connect directly to the blockchain. Buy, sell, and much more. Available without sign-up. Decentralized
 - [Multisig Wallet](https://multisig.nimiq.com) ([@nimiq](https://github.com/nimiq)): Share wallets with family, friends, and business partners
-- [Trust Wallet](https://trustwallet.com/nimiq-wallet) ([@trustwallet](https://github.com/trustwallet)): A wallet app for managing your coins on Android and iOS.
 
 ### Infrastructure
 
@@ -163,6 +163,7 @@
 - [Crypto Map](https://map.nimiq.com) ([@nimiq](https://github.com/nimiq)): Discover the best places to buy with crypto. Find crypto-friendly locations worldwide in our map. Start spending your crypto today!
 - [Staking Calculator](https://www.nimiq.com/staking-calculator) ([@nimiq](https://github.com/nimiq)): Empowered by Albatross, Nimiq's unique Proof-of-Stake algorithm, even small amounts of NIM can generate rewards. Plan ahead for staking and calculate your potential rewards with the Nimiq Staking Calculator.
 - [Nimiq FM](https://nimiq.fm) ([@nimiq](https://github.com/nimiq)): The soundtrack of the Nimiq blockchain. Real-time music generated from validator addresses as blocks are produced.
+- [ChainTracer](https://chaintracer.app/) ([@nimiq](https://github.com/nimiq)): Explore blocks and transactions, trace NIM between addresses, and verify staking pool payouts.
 - [Nim Stalker](https://nimstalker.com) ([@Albermonte](https://github.com/Albermonte)): A blockchain transaction graph visualizer. Search any address and discover the web of transactions.
 
 ### Promotion
@@ -184,8 +185,10 @@
 
 #### Games
 
-- ⭐ [Nimtris](https://nimtris.com) ([Source](https://github.com/eligioo/nimtris)) ([@Eligioo](https://github.com/Eligioo)): Block puzzle game that rewards your high scores with NIM while playing
+- [Darkfall](https://darkfall.subimpact.net) ([@subimpact](https://github.com/subimpact)): Pixel action RPG: 3 classes, 8 deep dungeons and an endless abyss, random loot, a player-run NIM marketplace, daily trials and a weekly race.
+- [Lemur Blocks](https://lemurblocks.heylogram.com) ([@jakalijey](https://github.com/jakalijey)): A pixel lemur climbs from the forest through the ages and eight planets to the top of the world. Mine ore, craft armor, climb the leaderboard and buy looks or extra ore with NIM.
 - [NimJump](https://nimjump.zetashare.com) ([Source](https://github.com/nimjump/game)) ([@emrealt34](https://github.com/emrealt34)): Earn Nimiq jump, dodge, and climb as high as you can with tap or gyro-tilt controls.
+- [Nimtris](https://nimtris.com) ([Source](https://github.com/eligioo/nimtris)) ([@Eligioo](https://github.com/Eligioo)): Block puzzle game that rewards your high scores with NIM while playing
 - [PlayNimiq](https://playnimiq.com/) ([@maestroi](https://github.com/maestroi)): Play skill-based games, compete on global leaderboards, and earn real NIM rewards. Connect your Nimiq wallet and prove your skills.
 
 #### Social
@@ -194,10 +197,43 @@
 - [Knock](https://knockchat.org) ([Source](https://github.com/kaichaosun/knock-chat)) ([@kaichaosun](https://github.com/kaichaosun)): Chat on Nimiq. For friends, family and community - not for spam.
 - [Nimiq Space](https://nimiq.space) ([Source](https://github.com/harlski/nspace)) ([@harlski](https://github.com/harlski)): Social-first multiplayer sandbox, build, create, earn.
 
+#### Earning
+
+- [CediNest](https://cedinest.vercel.app) ([Source](https://github.com/rofyray/cedinest)) ([@rofyray](https://github.com/rofyray)): Save USDT in Aave on Polygon and see every balance, goal and gain in Ghana cedis. Stamp a saving whenever you can, pay a tiny NIM fee, and watch your monthly stamp card fill up.
+- [Kittora](https://kittora.xyz) ([Source](https://github.com/Stella112/kittora)) ([@Stella112](https://github.com/Stella112)): Save in USDT that earns and run esusu/ajo savings groups: shares, loans with guarantors, a social fund and Share-Out, with no gas fees
+- [Kuza](https://kuza.swiftbotlab.workers.dev/) ([Source](https://github.com/swiftbotlabs/kuza)) ([@swiftbotlabs](https://github.com/swiftbotlabs)): Savings goals that grow in your own NIM stake. Set a goal, stake toward it with a validator, and let friends chip in with a link. Kuza never holds your NIM.
+
+#### Marketplaces
+
+- ⭐ [SwapSpace](https://swapspace.nimpay.app/) ([@nimiq](https://github.com/nimiq)): Swap NIM and USDT with almost any coin, comparing offers from SwapSpace's exchange partners, right in Nimiq Pay
+
 #### Productivity
 
 - [NimBooks](https://nimbooks.subimpact.net) ([Source](https://github.com/subimpact/nimbooks)) ([@subimpact](https://github.com/subimpact)): The books for your Nimiq wallet: balances, history, statements, payment requests, and signed proof-of-payment receipts.
 - [PACT](https://pact-nimiq.vercel.app) ([Source](https://github.com/khaleed0019/pact)) ([@khaleed0019](https://github.com/khaleed0019)): Turn a spoken deal into terms both sides sign with their Nimiq wallet, then track delivery and pay straight from the agreement.
+
+#### Creator tools
+
+- [Hive](https://hive.heylogram.com) ([Source](https://github.com/jakalijey/pigeon/tree/main/hive)) ([@jakalijey](https://github.com/jakalijey)): Every name registered on Pigeon gets a cell: publish your site or app, sign its settings with your wallet, see who visits and take NIM tips straight to your wallet.
+
+#### Education
+
+- [PROOF](https://proof.nimagent.online) ([Source](https://github.com/LegendaryTunzeverywhere/PROOF)) ([@LegendaryTunzeverywhere](https://github.com/LegendaryTunzeverywhere)): PROOF is a skill verification marketplace, built as a Nimiq mini app. Traditional platforms certify that you watched something. It verifies that you can do a skill and turns it into verifiable income.
+
+#### Shopping & deals
+
+- [NimShop](https://shop.nimiqbase.com) ([Source](https://github.com/emrealt34/nimiqshop)) ([@emrealt34](https://github.com/emrealt34)): Gift cards, eSIMs and mobile top-ups. Pay inside Nimiq Pay with NIM or USDT.
+- [NimStamp](https://nimstamp.vercel.app) ([Source](https://github.com/big14way/nimstamp)) ([@big14way](https://github.com/big14way)): Self-serve loyalty stamp cards for any business. Customers earn a stamp automatically when they pay in NIM; rewards are redeemed with a wallet signature.
+
+#### On-chain services
+
+- [AbaPay](https://nim.abapays.com) ([Source](https://github.com/investorphem/AbaPay)) ([@investorphem](https://github.com/investorphem)): Pay bills with NIM: Nigerian airtime, data, electricity, cable TV, exam PINs and bank transfers, plus phone top-ups in 140+ countries.
+- [Ferry](https://ferry-beta.vercel.app) ([Source](https://github.com/Manuel-dev01/ferry)) ([@Manuel-dev01](https://github.com/Manuel-dev01)): Cash out NIM or USDT to banks, mobile money and airtime in 13 countries. Compare offers, approve once, and see the receipt when it lands.
+- [NimPoint](https://nimpoint.vercel.app) ([Source](https://github.com/opeblow/NIMPOINT)) ([@opeblow](https://github.com/opeblow)): Every POS stand, a NIM cash point. Cash out NIM to any Nigerian bank or as cash from a local agent, and top up the same way. Verified on-chain.
+- [Pigeon](https://pigeon.heylogram.com) ([Source](https://github.com/jakalijey/pigeon)) ([@jakalijey](https://github.com/jakalijey)): Pay anyone on Nimiq by name. Send, request and split NIM with .nim names; every person shows with their Identicon and fake links are blocked.
+- [Ponte](https://tryponte.xyz) ([Source](https://github.com/mrnetwork0001/Ponte)) ([@mrnetwork0001](https://github.com/mrnetwork0001)): Swap, spend and cash out NIM inside Nimiq Pay: Nigerian bills, airtime and data, European eSIMs, gasless NIM ⇄ USDT swaps, QR payments and P2P cash-out. For Nigeria, Europe and in between.
+- [Rewind](https://rewind-rho.vercel.app) ([Source](https://github.com/Harshyadav442277/rewind)) ([@Harshyadav442277](https://github.com/Harshyadav442277)): Refunds for NIM payments. The buyer signs a one-time request in Nimiq Pay, and the payment and refund are both verified on chain. Try it with a 0.01 NIM demo.
+- [Thence](https://paywiththence.cv) ([Source](https://github.com/kaelah971/thence)) ([@kaelah971](https://github.com/kaelah971)): Recipient-first cross-chain payments: pay with NIM in Nimiq Pay and your recipient receives USDC on a supported blockchain such as Polygon.
 
 ### EVM
 
@@ -216,6 +252,10 @@
 
 - ⭐ [EVM Mini Wallet](https://evm-mini-wallet.vercel.app) ([Source](https://github.com/Albermonte/evm-mini-wallet)) ([@Albermonte](https://github.com/Albermonte)): Lightweight, mobile-first wallet for sending and receiving tokens across EVM chains
 - [DappRadar](https://dappradar.com): Platform for discovering and tracking decentralized applications across multiple blockchains
+
+#### On-chain services
+
+- [Jumpa](https://usejumpa.com/nimiq) ([Source](https://github.com/official-jumpa/jumpa-web-app)) ([@martinvibes](https://github.com/martinvibes)): Cash out USDT to any Nigerian bank, top up USDT with Naira, and buy airtime and data, or just ask the chat. Gasless, no sign-up, right in Nimiq Pay.
 
 <!-- /automd -->
 
@@ -237,7 +277,6 @@ Where you can buy, sell, or trade Nimiq:
 - [HitBTC](https://hitbtc.com/)
 - [Kriptomat](https://kriptomat.io/)
 - [Kucoin](https://www.kucoin.com/trade)
-- [MEXC](https://www.mexc.com/)
 - [SimpleSwap](https://simpleswap.io/)
 - [StealthEX](https://stealthex.io/)
 - [Swapspace](https://swapspace.co/)
