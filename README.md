@@ -200,6 +200,7 @@
 #### Earning
 
 - [CediNest](https://cedinest.vercel.app) ([Source](https://github.com/rofyray/cedinest)) ([@rofyray](https://github.com/rofyray)): Save USDT in Aave on Polygon and see every balance, goal and gain in Ghana cedis. Stamp a saving whenever you can, pay a tiny NIM fee, and watch your monthly stamp card fill up.
+- [Get ransom](https://get-ransom.vercel.app) ([Source](https://github.com/Jr-kenny/get-ransom)) ([@Jr-kenny](https://github.com/Jr-kenny)): Get Ransom puts NIM bounties on GitHub issues. Import an issue, sign a promise for the pot, claim with a PR. On merge, the creator pays you from Nimiq Pay. No platform escrow.
 - [Kittora](https://kittora.xyz) ([Source](https://github.com/Stella112/kittora)) ([@Stella112](https://github.com/Stella112)): Save in USDT that earns and run esusu/ajo savings groups: shares, loans with guarantors, a social fund and Share-Out, with no gas fees
 - [Kuza](https://kuza.swiftbotlab.workers.dev/) ([Source](https://github.com/swiftbotlabs/kuza)) ([@swiftbotlabs](https://github.com/swiftbotlabs)): Savings goals that grow in your own NIM stake. Set a goal, stake toward it with a validator, and let friends chip in with a link. Kuza never holds your NIM.
 
