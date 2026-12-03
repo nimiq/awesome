@@ -20,6 +20,7 @@
 
 - [CediNest](https://cedinest.vercel.app) ([Source](https://github.com/rofyray/cedinest)) ([@rofyray](https://github.com/rofyray)): Save USDT in Aave on Polygon and see every balance, goal and gain in Ghana cedis. Stamp a saving whenever you can, pay a tiny NIM fee, and watch your monthly stamp card fill up.
 - [Kittora](https://kittora.xyz) ([Source](https://github.com/Stella112/kittora)) ([@Stella112](https://github.com/Stella112)): Save in USDT that earns and run esusu/ajo savings groups: shares, loans with guarantors, a social fund and Share-Out, with no gas fees
+- [Kuza](https://kuza.swiftbotlab.workers.dev/) ([Source](https://github.com/swiftbotlabs/kuza)) ([@swiftbotlabs](https://github.com/swiftbotlabs)): Savings goals that grow in your own NIM stake. Set a goal, stake toward it with a validator, and let friends chip in with a link. Kuza never holds your NIM.
 
 #### Marketplaces
 
@@ -51,6 +52,7 @@
 - [Pigeon](https://pigeon.heylogram.com) ([Source](https://github.com/jakalijey/pigeon)) ([@jakalijey](https://github.com/jakalijey)): Pay anyone on Nimiq by name. Send, request and split NIM with .nim names; every person shows with their Identicon and fake links are blocked.
 - [Ponte](https://tryponte.xyz) ([Source](https://github.com/mrnetwork0001/Ponte)) ([@mrnetwork0001](https://github.com/mrnetwork0001)): Swap, spend and cash out NIM inside Nimiq Pay: Nigerian bills, airtime and data, European eSIMs, gasless NIM ⇄ USDT swaps, QR payments and P2P cash-out. For Nigeria, Europe and in between.
 - [Rewind](https://rewind-rho.vercel.app) ([Source](https://github.com/Harshyadav442277/rewind)) ([@Harshyadav442277](https://github.com/Harshyadav442277)): Refunds for NIM payments. The buyer signs a one-time request in Nimiq Pay, and the payment and refund are both verified on chain. Try it with a 0.01 NIM demo.
+- [Thence](https://paywiththence.cv) ([Source](https://github.com/kaelah971/thence)) ([@kaelah971](https://github.com/kaelah971)): Recipient-first cross-chain payments: pay with NIM in Nimiq Pay and your recipient receives USDC on a supported blockchain such as Polygon.
 
 ### EVM
 

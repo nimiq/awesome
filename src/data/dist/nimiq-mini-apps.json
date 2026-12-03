@@ -109,6 +109,18 @@
       "slug": "knock"
     },
     {
+      "name": "Kuza",
+      "url": "https://kuza.swiftbotlab.workers.dev/",
+      "type": "nimiq",
+      "category": "Earning",
+      "description": "Savings goals that grow in your own NIM stake. Set a goal, stake toward it with a validator, and let friends chip in with a link. Kuza never holds your NIM.",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/swiftbotlabs-kuza.svg",
+      "source": "https://github.com/swiftbotlabs/kuza",
+      "developer": "@swiftbotlabs",
+      "featured": false,
+      "slug": "kuza"
+    },
+    {
       "name": "Lemur Blocks",
       "url": "https://lemurblocks.heylogram.com",
       "type": "nimiq",
@@ -275,6 +287,18 @@
       "developer": "@Harshyadav442277",
       "featured": false,
       "slug": "rewind"
+    },
+    {
+      "name": "Thence",
+      "url": "https://paywiththence.cv",
+      "type": "nimiq",
+      "category": "On-chain services",
+      "description": "Recipient-first cross-chain payments: pay with NIM in Nimiq Pay and your recipient receives USDC on a supported blockchain such as Polygon.",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/kaelah971-thence.svg",
+      "source": "https://github.com/kaelah971/thence",
+      "developer": "@kaelah971",
+      "featured": false,
+      "slug": "thence"
     }
   ],
   "evm": [
