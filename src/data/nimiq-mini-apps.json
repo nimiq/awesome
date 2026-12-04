@@ -187,6 +187,17 @@
     "featured": false
   },
   {
+    "name": "Nimbles",
+    "url": "https://nimbles-mainnet.fly.dev",
+    "type": "nimiq",
+    "category": "Games",
+    "description": "Skill-only games inside Nimiq Pay.\n\nPlay free, or stake NIM against real rivals. Get paid instantly or lock your wins in a savings jar to earn interest.",
+    "logo": "./assets/mini-apps/ashthunder-nimbles.svg",
+    "source": "https://github.com/ashThunder/nimbles",
+    "developer": "@AshThunder",
+    "featured": false
+  },
+  {
     "name": "NimBooks",
     "url": "https://nimbooks.subimpact.net",
     "type": "nimiq",
