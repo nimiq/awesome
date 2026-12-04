@@ -193,7 +193,7 @@
     "category": "Productivity",
     "description": "The books for your Nimiq wallet: balances, history, statements, payment requests, and signed proof-of-payment receipts.",
     "logo": "./assets/mini-apps/subimpact-nimbooks.svg",
-    "source": "https://github.com/subimpact/nimbooks",
+    "source": null,
     "developer": "@subimpact",
     "featured": false
   },
