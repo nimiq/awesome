@@ -1,0 +1,32 @@
+[
+  {
+    "cycle": "cycle1",
+    "announcement": "https://www.nimiq.com/blog/mini-apps-competition-cycle-1-winner-announcement/",
+    "winners": [
+      { "login": "Harlski", "title": "1st place" },
+      { "login": "emrealt34", "title": "2nd place" },
+      { "login": "mystiquemide", "title": "3rd place" }
+    ]
+  },
+  {
+    "cycle": "cycle2",
+    "announcement": "https://www.nimiq.com/blog/mini-apps-competition-cycle-2-winner-announcement/",
+    "winners": [
+      { "login": "kaichaosun", "title": "1st place" },
+      { "login": "Jayobebe", "title": "Tied 2nd place" },
+      { "login": "Andjroo111", "title": "Tied 2nd place" },
+      { "login": "LegendaryTunzeverywhere", "title": "3rd place" }
+    ]
+  },
+  {
+    "cycle": "cycle3",
+    "announcement": "https://www.nimiq.com/blog/mini-apps-competition-cycle-3-winner-announcement/",
+    "winners": [
+      { "login": "emrealt34", "title": "Pay winner" },
+      { "login": "aziz-chourou", "title": "Save winner" },
+      { "login": "shrooms08", "title": "Earn winner" },
+      { "login": "NimiqBlue", "title": "On/Off-Ramp winner" },
+      { "login": "AshThunder", "title": "Community Council Bonus" }
+    ]
+  }
+]

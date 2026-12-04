@@ -1,0 +1,101 @@
+/* eslint-disable test/no-import-node-test -- The repo runs tests with Node. */
+import assert from 'node:assert/strict'
+import { test } from 'node:test'
+
+const { buildMiniAppCatalog } = await import('./mini-app-catalog.js')
+
+const commit = 'a'.repeat(40)
+const curatedApp = {
+  name: 'PACT',
+  slug: 'pact',
+  category: 'Productivity',
+  url: 'https://pact.example/',
+  source: 'https://github.com/Builder/pact',
+  developer: '@Builder',
+  description: 'Curated summary',
+  logo: 'https://assets.example/pact.svg',
+  featured: false,
+}
+const curated = { nimiq: [curatedApp], evm: [] }
+
+function submission(cycle: string, login: string, overrides = {}) {
+  const media = `https://nimiq.github.io/miniappscompetition-submissions/${cycle}/${login}`
+  return {
+    cycle,
+    github_login: login,
+    app_name: 'Pact',
+    url: 'https://pact.example',
+    repo_url: 'https://github.com/builder/pact.git',
+    category: 'Pay',
+    description: 'Full competition description',
+    tagline: 'A competition tagline',
+    icon: `${media}/icon.png`,
+    thumbnail: `${media}/thumbnail.gif`,
+    screenshots: [`${media}/screenshot-1.webp`, 'https://assets.example/foreign.png'],
+    ...overrides,
+  }
+}
+
+const awards = [{
+  cycle: 'cycle3',
+  announcement: 'https://www.nimiq.com/blog/cycle-3/',
+  winners: [{ login: 'bUiLdEr', title: 'Pay winner' }],
+}]
+
+test('enriches the curated app, keeps its route, and preserves each cycle and award', () => {
+  const later = submission('cycle3', 'Builder', { app_name: 'Pact.v2', team_members: null })
+  const catalog = buildMiniAppCatalog(curated, { commit, apps: [later, submission('cycle2', 'Builder')] }, awards)
+
+  assert.equal(catalog.apps.length, 1)
+  const app = catalog.apps[0]!
+  assert.deepEqual({ ...app, submissions: undefined }, {
+    ...curatedApp,
+    id: 'nimiq/pact',
+    type: 'nimiq',
+    availability: 'listed',
+    submissions: undefined,
+  })
+  assert.deepEqual(app.submissions.map(entry => entry.id), ['cycle3/builder', 'cycle2/builder'])
+  assert.equal(app.submissions[0]?.description, 'Full competition description')
+  assert.equal(app.submissions[0]?.thumbnail, `https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/${commit}/cycle3/Builder/thumbnail.gif`)
+  assert.deepEqual(app.submissions[0]?.screenshots, [`https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/${commit}/cycle3/Builder/screenshot-1.webp`])
+  assert.deepEqual(app.submissions[0]?.award, { title: 'Pay winner', announcement: awards[0]?.announcement })
+})
+
+test('keeps different apps with the same name and admits reachable entries automatically', () => {
+  const firstUrl = 'https://working.example/launch?example=1'
+  const secondUrl = 'https://working.example/other'
+  const feed = { commit, apps: [
+    submission('cycle1', 'Alice', { url: firstUrl, repo_url: 'https://github.com/alice/pact' }),
+    submission('cycle1', 'Bob', { url: secondUrl, repo_url: 'https://github.com/bob/pact' }),
+  ] }
+  const catalog = buildMiniAppCatalog(curated, feed, [], {
+    [firstUrl]: { status: 'reachable', reason: 'HTTP 200' },
+    [secondUrl]: { status: 'unavailable', reason: 'HTTP 404' },
+  })
+
+  assert.deepEqual(catalog.apps.map(app => [app.id, app.availability, app.url]), [
+    ['nimiq/pact', 'listed', curatedApp.url],
+    ['competition/cycle1/alice', 'reachable', firstUrl],
+    ['competition/cycle1/bob', 'unavailable', secondUrl],
+  ])
+})
+
+test('keeps the first stable identity when the same builder moves a re-entry to another URL', () => {
+  const oldUrl = 'https://pact.example/v1'
+  const newUrl = 'https://pact.example/v2'
+  const catalog = buildMiniAppCatalog({ nimiq: [], evm: [] }, { commit, apps: [
+    submission('cycle2', 'Builder', { url: newUrl }),
+    submission('cycle1', 'Builder', { url: oldUrl }),
+  ] }, [], { [oldUrl]: { status: 'reachable', reason: 'HTTP 200' } })
+
+  assert.deepEqual(catalog.apps.map(app => [app.id, app.url, app.availability]), [
+    ['competition/cycle1/builder', oldUrl, 'reachable'],
+  ])
+})
+
+test('fails visibly for duplicate submission IDs or awards whose source entry is missing', () => {
+  const duplicate = submission('cycle3', 'Builder')
+  assert.throws(() => buildMiniAppCatalog(curated, { commit, apps: [duplicate, duplicate] }, []), /Duplicate submission cycle3\/builder/)
+  assert.throws(() => buildMiniAppCatalog(curated, { commit, apps: [] }, awards), /Award has no submission: cycle3\/builder/)
+})
