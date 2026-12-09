@@ -1,6 +1,7 @@
 import type { InferOutput } from 'valibot'
 import { array, boolean, nullable, object, optional, parse, pipe, regex, safeParse, string } from 'valibot'
 import { MiniAppCategorySchema } from './mini-app-categories.js'
+import { MiniAppMediaSchema } from './mini-app-media.js'
 
 const CuratedAppSchema = object({
   name: string(),
@@ -12,6 +13,7 @@ const CuratedAppSchema = object({
   description: string(),
   logo: string(),
   featured: boolean(),
+  media: optional(MiniAppMediaSchema),
 })
 
 const CycleSchema = pipe(string(), regex(/^cycle[1-9]\d*$/))

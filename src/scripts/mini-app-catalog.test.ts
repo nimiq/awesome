@@ -99,3 +99,10 @@ test('fails visibly for duplicate submission IDs or awards whose source entry is
   assert.throws(() => buildMiniAppCatalog(curated, { commit, apps: [duplicate, duplicate] }, []), /Duplicate submission cycle3\/builder/)
   assert.throws(() => buildMiniAppCatalog(curated, { commit, apps: [] }, awards), /Award has no submission: cycle3\/builder/)
 })
+
+test('carries media submitted with a curated listing into the combined catalog', () => {
+  const media = { description: 'An optional full description', screenshots: ['https://assets.example/screenshot-1.png'] }
+  const catalog = buildMiniAppCatalog({ nimiq: [{ ...curatedApp, media }], evm: [] }, { commit, apps: [] }, [])
+  assert.deepEqual(catalog.apps[0]?.media, media)
+  assert.deepEqual(catalog.apps[0]?.submissions, [])
+})

@@ -10,7 +10,7 @@
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "typecheck": "tsc --noEmit",
-    "test:mini-app-catalog": "esno ./scripts/mini-app-catalog.test.ts && esno ./scripts/mini-app-launch.test.ts",
+    "test:mini-app-catalog": "esno ./scripts/mini-app-catalog.test.ts && esno ./scripts/mini-app-launch.test.ts && esno ./scripts/mini-app-media.test.ts",
     "test:mini-app-categories": "esno ./scripts/mini-app-categories.test.ts",
     "test:optimize-assets": "esno ./scripts/optimize-assets.test.ts",
     "validate:mini-app-categories": "pnpm run test:mini-app-categories && esno ./scripts/validate-mini-app-categories.ts",
@@ -21,6 +21,7 @@
     "@iconify/utils": "^3.0.2",
     "esno": "^4.8.0",
     "execa": "^9.5.2",
+    "image-meta": "0.2.2",
     "svgo": "^4.0.0"
   },
   "devDependencies": {
