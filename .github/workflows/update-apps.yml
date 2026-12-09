@@ -12,6 +12,7 @@ on:
       - '!src/data/dist/nimiq-apps.archive.json'
       - '!src/data/dist/rpc-servers.json'
       - '!src/data/dist/nimiq-mini-apps.json'
+      - '!src/data/dist/nimiq-mini-app-catalog.json'
   # Allow manual trigger
   workflow_dispatch:
 

@@ -1,4 +1,5 @@
 import type { MiniAppCategory } from './mini-app-categories.js'
+import type { MiniAppMedia } from './mini-app-media.js'
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import * as fs from 'node:fs/promises'
 import * as https from 'node:https'
@@ -6,8 +7,9 @@ import process from 'node:process'
 import { consola } from 'consola'
 import { $ } from 'execa'
 import { dirname, resolve } from 'pathe'
-import { array, boolean, literal, nullable, object, safeParse, string, union } from 'valibot'
+import { array, boolean, literal, nullable, object, optional, safeParse, string, union } from 'valibot'
 import { MINI_APP_CATEGORIES, MiniAppCategorySchema } from './mini-app-categories.js'
+import { getMiniAppMediaErrors, MiniAppMediaSchema, publicMiniAppMedia } from './mini-app-media.js'
 import { optimizeAssets } from './optimize-assets.js'
 
 const __dirname = dirname('.')
@@ -246,6 +248,7 @@ interface MiniApp {
   source: string | null
   developer: string | null
   featured: boolean
+  media?: MiniAppMedia
 }
 
 const MiniAppTypeSchema = union([literal('nimiq'), literal('evm')])
@@ -260,6 +263,7 @@ const MiniAppSchema = object({
   source: nullable(string()),
   developer: nullable(string()),
   featured: boolean(),
+  media: optional(MiniAppMediaSchema),
 })
 
 const MiniAppArraySchema = array(MiniAppSchema)
@@ -724,6 +728,14 @@ async function main() {
   }
 
   for (const miniApp of parsedMiniAppsJson) {
+    if (miniApp.media) {
+      const appId = `${miniApp.type}-${generateSlug(miniApp.name)}`
+      for (const error of getMiniAppMediaErrors(miniApp.media, dataDir, appId)) {
+        consola.error(`[${miniApp.name}] ${error}`)
+        miniAppsValid = false
+      }
+    }
+
     if (miniApp.logo) {
       if (!miniApp.logo.endsWith('.svg')) {
         consola.error(`[${miniApp.name}] Logo must be SVG format, got: ${miniApp.logo}`)
@@ -828,6 +840,7 @@ async function main() {
     ...app,
     slug: generateSlug(app.name),
     logo: app.logo ? `${baseGithubRawUrl}/${app.logo.replace(/^\.\//, '')}` : '',
+    ...(app.media && { media: publicMiniAppMedia(app.media, baseGithubRawUrl) }),
   })
 
   const distMiniApps = {
