@@ -61,7 +61,7 @@ jobs:
               }
             `, {
               input: {
-                branch: { repositoryNameWithOwner: `${owner}/${repo}`, refName: context.ref },
+                branch: { repositoryNameWithOwner: `${owner}/${repo}`, branchName: context.ref.replace('refs/heads/', '') },
                 expectedHeadOid: context.sha,
                 message: { headline: 'chore(catalog): refresh mini apps' },
                 fileChanges: { additions: [{ path, contents: content.toString('base64') }] },
