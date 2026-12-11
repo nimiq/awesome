@@ -165,6 +165,57 @@
       "submissions": []
     },
     {
+      "name": "Dibs",
+      "slug": "dibs",
+      "category": "Earning",
+      "url": "https://dibs-sepia.vercel.app",
+      "source": "https://github.com/khadijachou/dibs",
+      "developer": "@khadijachou",
+      "description": "Save NIM for a gift card. Your NIM is staked and earns while you wait, then you get the card in Nimiq Pay.",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/khadijachou-dibs.svg",
+      "featured": false,
+      "id": "nimiq/dibs",
+      "type": "nimiq",
+      "availability": "listed",
+      "submissions": [
+        {
+          "id": "cycle3/aziz-chourou",
+          "cycle": "cycle3",
+          "login": "aziz-chourou",
+          "name": "Dibs",
+          "url": "https://dibs-sepia.vercel.app",
+          "source": "https://github.com/khadijachou/dibs",
+          "category": "Save",
+          "description": "Dibs is a Mini App in Nimiq Pay that helps you save for gift cards. Choose Steam, Amazon, Netflix, Apple or 17 other brands, put aside NIM every week, and redeem your card with one tap once you hit your goal. Your savings earn rewards along the way.",
+          "tagline": "Call dibs. Save up. It's yours.",
+          "icon": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/aziz-chourou/icon.png",
+          "thumbnail": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/aziz-chourou/thumbnail.png",
+          "screenshots": [
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/aziz-chourou/screenshot-2.png",
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/aziz-chourou/screenshot-3.png",
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/aziz-chourou/screenshot-4.png",
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/aziz-chourou/screenshot-5.png"
+          ],
+          "video": "https://youtu.be/y2SuazkWBkM",
+          "pricing": "Free",
+          "submittedAt": "2026-11-11T02:11:08.736Z",
+          "teamName": "Churros",
+          "teamMembers": [
+            "Aziz Chourou",
+            "Khadija Chourou"
+          ],
+          "award": {
+            "title": "Save winner",
+            "announcement": "https://www.nimiq.com/blog/mini-apps-competition-cycle-3-winner-announcement/"
+          },
+          "launch": {
+            "status": "reachable",
+            "reason": "HTTP 200"
+          }
+        }
+      ]
+    },
+    {
       "name": "Ferry",
       "slug": "ferry",
       "category": "On-chain services",
@@ -4716,7 +4767,7 @@
       "source": "https://github.com/Benita2001/NimCare",
       "developer": "@Benita2001",
       "featured": false,
-      "availability": "reachable",
+      "availability": "unavailable",
       "submissions": [
         {
           "id": "cycle2/benita2001",
@@ -4741,8 +4792,8 @@
           "teamName": "Benita",
           "teamMembers": [],
           "launch": {
-            "status": "reachable",
-            "reason": "HTTP 200"
+            "status": "unavailable",
+            "reason": "HTTP 402"
           }
         }
       ]
@@ -5148,7 +5199,7 @@
           ],
           "launch": {
             "status": "unconfirmed",
-            "reason": "HTTP 502"
+            "reason": "HTTP 530"
           }
         }
       ]
@@ -6775,7 +6826,7 @@
       "source": "https://github.com/levithefirst/preventah",
       "developer": "@levithefirst",
       "featured": false,
-      "availability": "reachable",
+      "availability": "unavailable",
       "submissions": [
         {
           "id": "cycle2/levithefirst",
@@ -6800,8 +6851,8 @@
           "teamName": null,
           "teamMembers": [],
           "launch": {
-            "status": "reachable",
-            "reason": "HTTP 200"
+            "status": "unavailable",
+            "reason": "HTTP 402"
           }
         }
       ]
@@ -8394,7 +8445,7 @@
       "source": "https://github.com/ramakrishnanhulk20/vettai",
       "developer": "@ramakrishnanhulk20",
       "featured": false,
-      "availability": "unavailable",
+      "availability": "reachable",
       "submissions": [
         {
           "id": "cycle2/ramakrishnanhulk20",
@@ -8421,8 +8472,8 @@
           "teamName": null,
           "teamMembers": [],
           "launch": {
-            "status": "unavailable",
-            "reason": "HTTP 402"
+            "status": "reachable",
+            "reason": "HTTP 200"
           }
         }
       ]
@@ -10260,7 +10311,8 @@
           "teamMembers": [],
           "launch": {
             "status": "reachable",
-            "reason": "HTTP 200"
+            "reason": "Previously reachable; latest check inconclusive",
+            "stale": true
           }
         }
       ]
@@ -10397,7 +10449,8 @@
           "teamMembers": [],
           "launch": {
             "status": "reachable",
-            "reason": "HTTP 200"
+            "reason": "Previously reachable; latest check inconclusive",
+            "stale": true
           }
         }
       ]
@@ -10444,57 +10497,6 @@
             "Owo",
             "Falcon"
           ],
-          "launch": {
-            "status": "reachable",
-            "reason": "HTTP 200"
-          }
-        }
-      ]
-    },
-    {
-      "id": "competition/cycle3/aziz-chourou",
-      "slug": "aziz-chourou",
-      "type": null,
-      "category": null,
-      "name": "Dibs",
-      "url": "https://dibs-sepia.vercel.app",
-      "description": "Call dibs. Save up. It's yours.",
-      "logo": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/aziz-chourou/icon.png",
-      "source": "https://github.com/khadijachou/dibs",
-      "developer": "@aziz-chourou",
-      "featured": false,
-      "availability": "reachable",
-      "submissions": [
-        {
-          "id": "cycle3/aziz-chourou",
-          "cycle": "cycle3",
-          "login": "aziz-chourou",
-          "name": "Dibs",
-          "url": "https://dibs-sepia.vercel.app",
-          "source": "https://github.com/khadijachou/dibs",
-          "category": "Save",
-          "description": "Dibs is a Mini App in Nimiq Pay that helps you save for gift cards. Choose Steam, Amazon, Netflix, Apple or 17 other brands, put aside NIM every week, and redeem your card with one tap once you hit your goal. Your savings earn rewards along the way.",
-          "tagline": "Call dibs. Save up. It's yours.",
-          "icon": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/aziz-chourou/icon.png",
-          "thumbnail": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/aziz-chourou/thumbnail.png",
-          "screenshots": [
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/aziz-chourou/screenshot-2.png",
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/aziz-chourou/screenshot-3.png",
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/aziz-chourou/screenshot-4.png",
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/aziz-chourou/screenshot-5.png"
-          ],
-          "video": "https://youtu.be/y2SuazkWBkM",
-          "pricing": "Free",
-          "submittedAt": "2026-11-11T02:11:08.736Z",
-          "teamName": "Churros",
-          "teamMembers": [
-            "Aziz Chourou",
-            "Khadija Chourou"
-          ],
-          "award": {
-            "title": "Save winner",
-            "announcement": "https://www.nimiq.com/blog/mini-apps-competition-cycle-3-winner-announcement/"
-          },
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -12665,7 +12667,7 @@
       "source": "https://github.com/skymiller1509-blip/Wedding-envelopes",
       "developer": "@skymiller1509-blip",
       "featured": false,
-      "availability": "unconfirmed",
+      "availability": "reachable",
       "submissions": [
         {
           "id": "cycle3/skymiller1509-blip",
@@ -12691,8 +12693,8 @@
           "teamName": null,
           "teamMembers": [],
           "launch": {
-            "status": "unconfirmed",
-            "reason": "HTTP 403"
+            "status": "reachable",
+            "reason": "HTTP 200"
           }
         }
       ]
@@ -12786,7 +12788,8 @@
           ],
           "launch": {
             "status": "reachable",
-            "reason": "HTTP 200"
+            "reason": "Previously reachable; latest check inconclusive",
+            "stale": true
           }
         }
       ]
