@@ -30,16 +30,6 @@
     "slug": "multisig-wallet"
   },
   {
-    "name": "Crypto Map",
-    "description": "Discover the best places to buy with crypto. Find crypto-friendly locations worldwide in our map. Start spending your crypto today!",
-    "link": "https://map.nimiq.com",
-    "type": "Insights",
-    "logo": "",
-    "screenshot": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/crypto-map.webp",
-    "developer": "@nimiq",
-    "slug": "crypto-map"
-  },
-  {
     "name": "Nimtris",
     "description": "Nimtris is a fun way to introduce people to Nimiq and cryptocurrencies. Set up an account and start earning some NIM by playing a Tetris-like game.",
     "link": "https://nimtris.com",
