@@ -6,9 +6,7 @@
 
 - [Darkfall](https://darkfall.subimpact.net) ([@subimpact](https://github.com/subimpact)): Pixel action RPG: 3 classes, 8 deep dungeons and an endless abyss, random loot, a player-run NIM marketplace, daily trials and a weekly race.
 - [Lemur Blocks](https://lemurblocks.heylogram.com) ([@jakalijey](https://github.com/jakalijey)): A pixel lemur climbs from the forest through the ages and eight planets to the top of the world. Mine ore, craft armor, climb the leaderboard and buy looks or extra ore with NIM.
-- [Nimbles](https://nimbles-mainnet.fly.dev) ([Source](https://github.com/ashThunder/nimbles)) ([@AshThunder](https://github.com/AshThunder)): Skill-only games inside Nimiq Pay.
-
-Play free, or stake NIM against real rivals. Get paid instantly or lock your wins in a savings jar to earn interest.
+- [Nimbles](https://nimbles-mainnet.fly.dev) ([Source](https://github.com/ashThunder/nimbles)) ([@AshThunder](https://github.com/AshThunder)): Skill-only games inside Nimiq Pay. Play free, or stake NIM against real rivals. Get paid instantly or lock your wins in a savings jar to earn interest.
 - [NimJump](https://nimjump.zetashare.com) ([Source](https://github.com/nimjump/game)) ([@emrealt34](https://github.com/emrealt34)): Earn Nimiq jump, dodge, and climb as high as you can with tap or gyro-tilt controls.
 - [Nimtris](https://nimtris.com) ([Source](https://github.com/eligioo/nimtris)) ([@Eligioo](https://github.com/Eligioo)): Block puzzle game that rewards your high scores with NIM while playing
 - [PlayNimiq](https://playnimiq.com/) ([@maestroi](https://github.com/maestroi)): Play skill-based games, compete on global leaderboards, and earn real NIM rewards. Connect your Nimiq wallet and prove your skills.
