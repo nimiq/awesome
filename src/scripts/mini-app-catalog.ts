@@ -37,6 +37,7 @@ const FeedSchema = object({
     submitted_at: optional(string()),
     team_name: optional(nullable(string())),
     team_members: optional(nullable(array(string()))),
+    x_account: optional(nullable(string())),
   })),
 })
 
@@ -76,6 +77,7 @@ export interface CompetitionSubmission {
   submittedAt?: string
   teamName?: string | null
   teamMembers: string[]
+  xAccount: string | null
   award?: { title: string, announcement: string }
   launch: LaunchCheck
 }
@@ -105,6 +107,11 @@ function webUrl(value: string | undefined) {
   catch {
     return null
   }
+}
+
+function xHandle(value: string | null | undefined) {
+  const text = value?.trim() ?? ''
+  return text.match(/(?:(?:x|twitter)\.com\/|@)(\w{1,15})\b/i)?.[1] ?? (/^\w{1,15}$/.test(text) ? text : null)
 }
 
 function launchKey(value: string) {
@@ -219,6 +226,7 @@ export function buildMiniAppCatalog(
       submittedAt: entry.submitted_at,
       teamName: entry.team_name,
       teamMembers: entry.team_members ?? [],
+      xAccount: xHandle(entry.x_account),
       award: awards.get(id),
       launch: Object.hasOwn(checks, url) ? checks[url]! : { status: 'unconfirmed', reason: 'Unchecked' },
     }

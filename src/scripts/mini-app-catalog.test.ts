@@ -106,3 +106,11 @@ test('carries media submitted with a curated listing into the combined catalog',
   assert.deepEqual(catalog.apps[0]?.media, media)
   assert.deepEqual(catalog.apps[0]?.submissions, [])
 })
+
+test('normalizes the submitted X account to a bare handle', () => {
+  const values = ['@builder', 'https://x.com/builder', 'twitter.com/builder', 'Team | @builder, @other', 'builder', 'not a handle', '', null, undefined]
+  const catalog = buildMiniAppCatalog({ nimiq: [], evm: [] }, { commit, apps: values.map((x_account, index) =>
+    submission('cycle1', `builder${index}`, { x_account, url: `https://pact.example/${index}`, app_name: `Pact ${index}` })) }, [])
+
+  assert.deepEqual(catalog.apps.flatMap(app => app.submissions.map(entry => entry.xAccount)), ['builder', 'builder', 'builder', 'builder', 'builder', null, null, null, null])
+})
