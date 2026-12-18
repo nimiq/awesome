@@ -1,4 +1,4 @@
-import type { MiniAppCatalog } from './mini-app-catalog.js'
+import type { MiniAppCatalog, MiniAppCollection } from './mini-app-catalog.js'
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
 import process from 'node:process'
@@ -8,6 +8,7 @@ import { checkMiniAppLaunch, checkMiniAppLaunches } from './mini-app-launch.js'
 
 const FEED_URL = 'https://nimiq.github.io/miniappscompetition-submissions/apps.json'
 const AWARDS = new URL('../data/mini-app-competition-awards.json', import.meta.url)
+const COLLECTIONS = new URL('../data/nimiq-mini-app-collections.json', import.meta.url)
 const LOCAL_CATALOG = new URL('../data/dist/nimiq-mini-apps.json', import.meta.url)
 
 function readJson(path: string | URL) {
@@ -27,7 +28,7 @@ function markdown(value: string) {
   return value.replace(/[\r\n]+/g, ' ').replace(/[\\|`*_<[>\]]/g, '\\$&')
 }
 
-function report(catalog: MiniAppCatalog) {
+function report(catalog: MiniAppCatalog, requested: MiniAppCollection[]) {
   const { apps, competitionCommit } = catalog
   const submissions = apps.flatMap(app => app.submissions.map(entry => ({ entry, app })))
   const listed = apps.filter(app => app.availability === 'listed')
@@ -50,6 +51,14 @@ function report(catalog: MiniAppCatalog) {
     'Reachability uses the latest definitive HTTPS check. Wallet integration and in-app behavior require separate testing.',
     '',
   ]
+
+  lines.push('## Collections', '')
+  for (const { id, title, apps: ids } of requested) {
+    const shown = catalog.collections.find(collection => collection.id === id)?.apps ?? []
+    const hidden = ids.filter(app => !shown.includes(app))
+    lines.push(`- ${markdown(title)}: ${shown.length} apps${shown.length ? '' : ' (hidden, needs 2 shown apps)'}${hidden.length ? `, not shown: ${hidden.map(markdown).join(', ')}` : ''}`)
+  }
+  lines.push('')
 
   for (const cycle of cycles) {
     const entries = submissions.filter(({ entry }) => entry.cycle === cycle)
@@ -79,10 +88,11 @@ const { values } = parseArgs({ options: {
 if (!values.output)
   throw new Error('Provide --output <directory> for the catalog and review report')
 
-const [curated, competition, awards] = await Promise.all([
+const [curated, competition, awards, collections] = await Promise.all([
   readJson(values.curated ?? LOCAL_CATALOG),
   loadCompetitionFeed(values.competition),
   readJson(AWARDS),
+  readJson(COLLECTIONS),
 ])
 const urls = getCompetitionLaunchUrls(competition)
 const previous = values.previous ? await readJson(values.previous) as MiniAppCatalog : undefined
@@ -90,10 +100,10 @@ if (previous && previous.version !== 1)
   throw new Error('Unsupported previous catalog version')
 const previousChecks = Object.fromEntries(previous?.apps.flatMap(app => app.submissions.map(entry => [entry.url, entry.launch])) ?? [])
 const checks = values['skip-launch-checks'] ? previousChecks : await checkMiniAppLaunches(urls, checkMiniAppLaunch, previousChecks)
-const catalog = buildMiniAppCatalog(curated, competition, awards, checks)
+const catalog = buildMiniAppCatalog(curated, competition, awards, checks, collections)
 await mkdir(values.output, { recursive: true })
 await Promise.all([
   writeFile(resolve(values.output, 'nimiq-mini-app-catalog.json'), `${JSON.stringify(catalog, null, 2)}\n`),
-  writeFile(resolve(values.output, 'mini-app-catalog-review.md'), report(catalog)),
+  writeFile(resolve(values.output, 'mini-app-catalog-review.md'), report(catalog, collections as MiniAppCollection[])),
 ])
 process.stdout.write(`Wrote ${catalog.apps.length} distinct apps to ${values.output}\n`)

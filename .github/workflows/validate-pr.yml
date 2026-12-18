@@ -68,6 +68,9 @@ jobs:
       - name: Validate mini app categories
         run: cd src && pnpm run validate:mini-app-categories
 
+      - name: Validate mini app collections
+        run: cd src && pnpm run validate:mini-app-collections
+
       - name: Typecheck
         run: cd src && pnpm run typecheck
 

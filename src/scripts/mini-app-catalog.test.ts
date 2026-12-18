@@ -114,3 +114,29 @@ test('normalizes the submitted X account to a bare handle', () => {
 
   assert.deepEqual(catalog.apps.flatMap(app => app.submissions.map(entry => entry.xAccount)), ['builder', 'builder', 'builder', 'builder', 'builder', null, null, null, null])
 })
+
+test('publishes collections with only the apps the catalog shows', () => {
+  const feed = { commit, apps: [
+    submission('cycle1', 'reachable', { url: 'https://reachable.example/', app_name: 'Reachable' }),
+    submission('cycle1', 'offline', { url: 'https://offline.example/', app_name: 'Offline' }),
+  ] }
+  const checks = {
+    'https://reachable.example/': { status: 'reachable' as const, reason: 'OK' },
+    'https://offline.example/': { status: 'unavailable' as const, reason: 'HTTP 404' },
+  }
+  const collections = [
+    { id: 'starter', title: 'Starter', description: 'First apps', apps: ['nimiq/pact', 'competition/cycle1/reachable', 'competition/cycle1/offline', 'evm/missing'] },
+    { id: 'tiny', title: 'Tiny', description: 'Too few left', apps: ['nimiq/pact', 'competition/cycle1/offline'] },
+  ]
+  const catalog = buildMiniAppCatalog(curated, feed, [], checks, collections)
+
+  assert.deepEqual(catalog.collections, [{ ...collections[0], apps: ['nimiq/pact', 'competition/cycle1/reachable'] }])
+})
+
+test('rejects malformed or duplicate collections', () => {
+  const collection = { id: 'starter', title: 'Starter', description: 'First apps', apps: ['nimiq/pact', 'evm/other'] }
+  assert.throws(() => buildMiniAppCatalog(curated, { commit, apps: [] }, [], {}, [collection, collection]), /Duplicate collection: starter/)
+  assert.throws(() => buildMiniAppCatalog(curated, { commit, apps: [] }, [], {}, [{ ...collection, apps: ['nimiq/pact', 'nimiq/pact'] }]), /lists an app twice/)
+  assert.throws(() => buildMiniAppCatalog(curated, { commit, apps: [] }, [], {}, [{ ...collection, id: 'Not a slug' }]))
+  assert.throws(() => buildMiniAppCatalog(curated, { commit, apps: [] }, [], {}, [{ ...collection, apps: ['nimiq/pact'] }]))
+})

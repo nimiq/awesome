@@ -27,6 +27,7 @@ This is a curated collection of Nimiq ecosystem projects with an automated build
 - `nimiq-resources.json` - Developer tools, documentation, and infrastructure
 - `nimiq-exchanges.json` - Exchanges supporting Nimiq (auto-fetched from API)
 - `nimiq-mini-apps.json` - Mini apps grouped as Nimiq or EVM entries
+- `nimiq-mini-app-collections.json` - Mini App collections shown in Nimiq Pay's catalog: `id` (slug), `title`, `description`, and `apps` as catalog IDs (`nimiq/<slug>`, `evm/<slug>`, `competition/<cycle>/<login>`). The catalog refresh keeps only listed or reachable apps and drops collections left with fewer than 2
 - `nimiq-explorers.json` - Mainnet and testnet explorers
 - `nimiq-rpc-servers.json` - Public mainnet and testnet RPC servers
 - `assets/` - Screenshots, logos, and other media files
