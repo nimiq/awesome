@@ -1,5 +1,5 @@
 import type { InferOutput } from 'valibot'
-import { array, boolean, nullable, object, optional, parse, pipe, regex, safeParse, string } from 'valibot'
+import { array, boolean, minLength, nullable, object, optional, parse, pipe, regex, safeParse, string } from 'valibot'
 import { MiniAppCategorySchema } from './mini-app-categories.js'
 import { MiniAppMediaSchema } from './mini-app-media.js'
 
@@ -47,6 +47,13 @@ const AwardsSchema = array(object({
   winners: array(object({ login: LoginSchema, title: string() })),
 }))
 
+const CollectionsSchema = array(object({
+  id: pipe(string(), regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/)),
+  title: string(),
+  description: string(),
+  apps: pipe(array(string()), minLength(2)),
+}))
+
 const TYPES = ['nimiq', 'evm'] as const
 const MEDIA_ORIGIN = 'https://nimiq.github.io'
 const MEDIA_PREFIX = '/miniappscompetition-submissions/'
@@ -91,10 +98,13 @@ export interface CatalogApp extends Omit<CuratedApp, 'category'> {
   submissions: CompetitionSubmission[]
 }
 
+export type MiniAppCollection = InferOutput<typeof CollectionsSchema>[number]
+
 export interface MiniAppCatalog {
   version: 1
   competitionCommit: string
   apps: CatalogApp[]
+  collections: MiniAppCollection[]
 }
 
 function webUrl(value: string | undefined) {
@@ -176,6 +186,7 @@ export function buildMiniAppCatalog(
   competitionInput: unknown,
   awardsInput: unknown,
   checks: Readonly<Record<string, LaunchCheck>> = {},
+  collectionsInput: unknown = [],
 ): MiniAppCatalog {
   const curated = parse(object({ nimiq: array(CuratedAppSchema), evm: array(CuratedAppSchema) }), curatedInput)
   const feed = parse(FeedSchema, competitionInput)
@@ -271,5 +282,27 @@ export function buildMiniAppCatalog(
     })
   }
 
-  return { version: 1, competitionCommit: feed.commit, apps: [...curatedApps, ...competitionApps] }
+  const apps = [...curatedApps, ...competitionApps]
+  return { version: 1, competitionCommit: feed.commit, apps, collections: buildCollections(collectionsInput, apps) }
+}
+
+export function parseMiniAppCollections(input: unknown): MiniAppCollection[] {
+  const collections = parse(CollectionsSchema, input)
+  const ids = new Set<string>()
+  for (const collection of collections) {
+    if (ids.has(collection.id))
+      throw new Error(`Duplicate collection: ${collection.id}`)
+    ids.add(collection.id)
+    if (new Set(collection.apps).size !== collection.apps.length)
+      throw new Error(`Collection ${collection.id} lists an app twice`)
+  }
+  return collections
+}
+
+function buildCollections(input: unknown, apps: CatalogApp[]) {
+  const collections = parseMiniAppCollections(input)
+  const shown = new Set(apps.filter(app => app.availability === 'listed' || app.availability === 'reachable').map(app => app.id))
+  return collections
+    .map(collection => ({ ...collection, apps: collection.apps.filter(id => shown.has(id)) }))
+    .filter(collection => collection.apps.length >= 2)
 }

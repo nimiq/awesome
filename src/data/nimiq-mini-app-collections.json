@@ -1,0 +1,100 @@
+[
+  {
+    "id": "grow-your-nim",
+    "title": "Grow your NIM",
+    "description": "Staking, rewards and yield",
+    "apps": [
+      "nimiq/kuza",
+      "nimiq/nimbooks",
+      "nimiq/cedinest",
+      "competition/cycle2/imprint-hash",
+      "competition/cycle2/julien59247787",
+      "competition/cycle3/bennytimz",
+      "competition/cycle3/shrooms08",
+      "competition/cycle3/efeaizesogie",
+      "competition/cycle3/onad1ocrypto"
+    ]
+  },
+  {
+    "id": "save-together",
+    "title": "Save together",
+    "description": "Savings circles with friends and family",
+    "apps": [
+      "nimiq/kittora",
+      "competition/cycle1/ajanaku1",
+      "competition/cycle1/successaje",
+      "competition/cycle3/mettodo",
+      "competition/cycle3/calebux",
+      "competition/cycle3/harshyadav442277",
+      "competition/cycle3/prashant-thakur77",
+      "competition/cycle3/minorcoder"
+    ]
+  },
+  {
+    "id": "spend-nim",
+    "title": "Spend your NIM",
+    "description": "Bills, gift cards and shops",
+    "apps": [
+      "nimiq/nimshop",
+      "nimiq/abapay",
+      "nimiq/nimstamp",
+      "competition/cycle3/aoki-non",
+      "competition/cycle2/aremuibrahim2222",
+      "competition/cycle3/fozagtx"
+    ]
+  },
+  {
+    "id": "split-the-bill",
+    "title": "Split the bill",
+    "description": "Share costs and settle up in a tap",
+    "apps": [
+      "nimiq/pigeon",
+      "competition/cycle3/ahkimochi",
+      "competition/cycle3/er-s-an",
+      "competition/cycle1/winsznx",
+      "competition/cycle1/dorakingx",
+      "competition/cycle2/erz2121",
+      "competition/cycle1/rbarais"
+    ]
+  },
+  {
+    "id": "cash-in-and-out",
+    "title": "Cash in and out",
+    "description": "Turn NIM into local money and back",
+    "apps": [
+      "nimiq/ferry",
+      "nimiq/ponte",
+      "nimiq/nimpoint",
+      "competition/cycle3/mbanyadev",
+      "competition/cycle3/jaywebtech",
+      "competition/cycle3/nimiqblue",
+      "competition/cycle3/theageofprimes"
+    ]
+  },
+  {
+    "id": "get-paid",
+    "title": "Get paid",
+    "description": "Invoices, payment links and tips",
+    "apps": [
+      "nimiq/nimbill",
+      "competition/cycle2/aloziephilemon5-dotcom",
+      "competition/cycle3/binasalama12",
+      "competition/cycle3/tobadaniel",
+      "competition/cycle3/madztipjar",
+      "competition/cycle3/davidsalako809-rgb"
+    ]
+  },
+  {
+    "id": "play-and-win",
+    "title": "Play and win",
+    "description": "Skill games with NIM on the line",
+    "apps": [
+      "nimiq/nimjump",
+      "nimiq/nimbles",
+      "nimiq/darkfall",
+      "nimiq/nimtris",
+      "nimiq/playnimiq",
+      "nimiq/lemur-blocks"
+    ]
+  }
+]

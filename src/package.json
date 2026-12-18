@@ -14,6 +14,7 @@
     "test:mini-app-categories": "esno ./scripts/mini-app-categories.test.ts",
     "test:optimize-assets": "esno ./scripts/optimize-assets.test.ts",
     "validate:mini-app-categories": "pnpm run test:mini-app-categories && esno ./scripts/validate-mini-app-categories.ts",
+    "validate:mini-app-collections": "esno ./scripts/validate-mini-app-collections.ts",
     "build": "esno ./scripts/build.ts",
     "preview:mini-app-catalog": "esno ./scripts/preview-mini-app-catalog.ts"
   },
