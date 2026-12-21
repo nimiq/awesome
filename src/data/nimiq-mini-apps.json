@@ -143,6 +143,24 @@
     "featured": false
   },
   {
+    "name": "Kickback",
+    "url": "https://kickback-nim.xyz/",
+    "type": "nimiq",
+    "category": "Earning",
+    "description": "Stake NIM once with a direct-payout pool and split every kickback your way: send some to someone you care about, restake some, keep the rest.",
+    "logo": "./assets/mini-apps/shrooms08-kickback.svg",
+    "source": "https://github.com/shrooms08/kickback",
+    "developer": "@shrooms08",
+    "featured": false,
+    "media": {
+      "cover": "./assets/mini-apps/nimiq-kickback/cover.png",
+      "wide": "./assets/mini-apps/nimiq-kickback/wide.png",
+      "screenshots": [
+        "./assets/mini-apps/nimiq-kickback/screenshot-1.png"
+      ]
+    }
+  },
+  {
     "name": "Kittora",
     "url": "https://kittora.xyz",
     "type": "nimiq",
