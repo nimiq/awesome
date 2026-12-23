@@ -433,6 +433,9 @@
     "logo": "./assets/mini-apps/julien59247787-validator-swipe.svg",
     "source": "https://github.com/Julien59247787/nimiq-app-validatorswipe",
     "developer": "@Julien59247787",
-    "featured": false
+    "featured": false,
+    "media": {
+      "wide": "./assets/mini-apps/nimiq-validator-swipe/wide.png"
+    }
   }
 ]
