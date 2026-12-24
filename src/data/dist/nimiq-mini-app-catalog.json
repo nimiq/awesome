@@ -8493,7 +8493,8 @@
           "xAccount": "SuperDevFavour",
           "launch": {
             "status": "reachable",
-            "reason": "HTTP 200"
+            "reason": "Previously reachable; latest check inconclusive",
+            "stale": true
           }
         }
       ]
@@ -10487,7 +10488,7 @@
       "source": "https://github.com/adam21426384/Deal-Jar.git",
       "developer": "@adam21426384",
       "featured": false,
-      "availability": "unconfirmed",
+      "availability": "reachable",
       "submissions": [
         {
           "id": "cycle3/adam21426384",
@@ -10515,8 +10516,8 @@
           "teamMembers": [],
           "xAccount": "bylinespace",
           "launch": {
-            "status": "unconfirmed",
-            "reason": "HTTP 503"
+            "status": "reachable",
+            "reason": "HTTP 200"
           }
         }
       ]
