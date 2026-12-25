@@ -55,8 +55,8 @@
           "teamMembers": [],
           "xAccount": "investorphem",
           "launch": {
-            "status": "reachable",
-            "reason": "HTTP 200"
+            "status": "unavailable",
+            "reason": "HTTP 402"
           }
         }
       ]
@@ -7357,7 +7357,7 @@
       "source": "https://github.com/minshuga108/chit",
       "developer": "@minshuga108",
       "featured": false,
-      "availability": "unavailable",
+      "availability": "reachable",
       "submissions": [
         {
           "id": "cycle2/minshuga108",
@@ -7387,8 +7387,8 @@
           ],
           "xAccount": "neon_isme",
           "launch": {
-            "status": "unavailable",
-            "reason": "HTTP 402"
+            "status": "reachable",
+            "reason": "HTTP 200"
           }
         }
       ]
@@ -8462,7 +8462,7 @@
       "source": "https://github.com/PhantomOz/nim-ramp",
       "developer": "@PhantomOz",
       "featured": false,
-      "availability": "reachable",
+      "availability": "unconfirmed",
       "submissions": [
         {
           "id": "cycle2/phantomoz",
@@ -8492,9 +8492,8 @@
           ],
           "xAccount": "SuperDevFavour",
           "launch": {
-            "status": "reachable",
-            "reason": "Previously reachable; latest check inconclusive",
-            "stale": true
+            "status": "unconfirmed",
+            "reason": "ERR_TLS_CERT_ALTNAME_INVALID"
           }
         }
       ]
@@ -10517,7 +10516,8 @@
           "xAccount": "bylinespace",
           "launch": {
             "status": "reachable",
-            "reason": "HTTP 200"
+            "reason": "Previously reachable; latest check inconclusive",
+            "stale": true
           }
         }
       ]
