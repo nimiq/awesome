@@ -763,7 +763,7 @@
       "name": "NimJump",
       "slug": "nimjump",
       "category": "Games",
-      "url": "https://nimjump.zetashare.com",
+      "url": "https://nimjump.nimiqbase.com",
       "source": "https://github.com/nimjump/game",
       "developer": "@emrealt34",
       "description": "Earn Nimiq jump, dodge, and climb as high as you can with tap or gyro-tilt controls.",
@@ -5656,7 +5656,7 @@
       "source": "https://github.com/davieslennox0/qorbit-nimiq",
       "developer": "@davieslennox0",
       "featured": false,
-      "availability": "reachable",
+      "availability": "unconfirmed",
       "submissions": [
         {
           "id": "cycle2/davieslennox0",
@@ -5683,9 +5683,8 @@
           "teamMembers": [],
           "xAccount": null,
           "launch": {
-            "status": "reachable",
-            "reason": "Previously reachable; latest check inconclusive",
-            "stale": true
+            "status": "unconfirmed",
+            "reason": "EPROTO"
           }
         }
       ]
