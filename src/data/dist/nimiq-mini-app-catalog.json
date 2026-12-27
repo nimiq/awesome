@@ -6884,7 +6884,8 @@
           "xAccount": "mackmv_",
           "launch": {
             "status": "reachable",
-            "reason": "HTTP 200"
+            "reason": "Previously reachable; latest check inconclusive",
+            "stale": true
           }
         }
       ]
