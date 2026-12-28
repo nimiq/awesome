@@ -6856,7 +6856,7 @@
       "source": "https://github.com/KAMEVETRICS/d-place",
       "developer": "@KAMEVETRICS",
       "featured": false,
-      "availability": "reachable",
+      "availability": "unconfirmed",
       "submissions": [
         {
           "id": "cycle2/kamevetrics",
@@ -6883,9 +6883,8 @@
           "teamMembers": [],
           "xAccount": "mackmv_",
           "launch": {
-            "status": "reachable",
-            "reason": "Previously reachable; latest check inconclusive",
-            "stale": true
+            "status": "unconfirmed",
+            "reason": "ABORT_ERR"
           }
         }
       ]
@@ -9924,7 +9923,7 @@
           "xAccount": "0xBonge",
           "launch": {
             "status": "unconfirmed",
-            "reason": "ABORT_ERR"
+            "reason": "ECONNREFUSED"
           }
         }
       ]
