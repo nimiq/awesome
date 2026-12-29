@@ -10516,7 +10516,7 @@
           "xAccount": "bylinespace",
           "launch": {
             "status": "unconfirmed",
-            "reason": "HTTP 503"
+            "reason": "HTTP 429"
           }
         }
       ]
@@ -10648,7 +10648,7 @@
           "xAccount": "IamAlikeX",
           "launch": {
             "status": "unconfirmed",
-            "reason": "HTTP 503"
+            "reason": "HTTP 429"
           }
         }
       ]
@@ -10788,7 +10788,8 @@
           "xAccount": null,
           "launch": {
             "status": "reachable",
-            "reason": "HTTP 200"
+            "reason": "Previously reachable; latest check inconclusive",
+            "stale": true
           }
         }
       ]
