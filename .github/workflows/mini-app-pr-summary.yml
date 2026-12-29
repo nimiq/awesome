@@ -98,7 +98,24 @@ jobs:
                 source: app.source ?? null,
                 developer: app.developer ?? null,
                 featured: app.featured ?? false,
+                media: {
+                  description: app.media?.description ?? '',
+                  cover: app.media?.cover ?? '',
+                  wide: app.media?.wide ?? '',
+                  screenshots: app.media?.screenshots ?? [],
+                },
               }
+            }
+
+            function formatMedia(app) {
+              const { description, cover, wide, screenshots } = comparableApp(app).media
+
+              return [
+                description && 'description',
+                cover && 'cover',
+                wide && 'wide',
+                screenshots.length > 0 && `screenshots (${screenshots.length})`,
+              ].filter(Boolean).join(', ')
             }
 
             function hasAppChanged(baseApp, headApp) {
@@ -119,6 +136,7 @@ jobs:
                 app.source ? formatLink(app.source) : '',
                 app.developer ? escapeTable(app.developer) : '',
                 app.featured ? 'true' : 'false',
+                formatMedia(app),
               ].join(' | ')
             }
 
@@ -173,8 +191,8 @@ jobs:
 
             const table = changes.length > 0
               ? [
-                  '| Status | Name | URL | Type | Category | Description | Logo | Source | Developer | Featured |',
-                  '| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |',
+                  '| Status | Name | URL | Type | Category | Description | Logo | Source | Developer | Featured | Media |',
+                  '| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |',
                   ...changes.map(formatRow).map(row => `| ${row} |`),
                 ].join('\n')
               : 'No added, edited, or removed mini app entries found.'
