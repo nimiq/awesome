@@ -79,12 +79,40 @@ jobs:
 
       - name: Commit and push if changed
         if: steps.git-check.outputs.changes == 'true'
+        env:
+          LINT_OUTCOME: ${{ steps.lint-check.outcome }}
         run: |
           git config --global user.name 'github-actions[bot]'
           git config --global user.email 'github-actions[bot]@users.noreply.github.com'
-          if [ "${{ steps.lint-check.outcome }}" = "failure" ]; then
-            git commit -am "chore: auto-fix linting issues and update documentation"
-          else
-            git commit -am "chore: update documentation and distribution files"
-          fi
-          git push
+          max_attempts=3
+          lint_outcome="$LINT_OUTCOME"
+
+          for ((attempt = 1; ; attempt++)); do
+            base=$(git rev-parse HEAD)
+            if [ "$lint_outcome" = "failure" ]; then
+              git commit -am "chore: auto-fix linting issues and update documentation"
+            else
+              git commit -am "chore: update documentation and distribution files"
+            fi
+
+            if git push origin "HEAD:$GITHUB_REF"; then
+              exit 0
+            fi
+
+            git fetch --depth=1 origin "$GITHUB_REF"
+            if [ "$(git rev-parse FETCH_HEAD)" = "$base" ] || [ "$attempt" -eq "$max_attempts" ]; then
+              echo "::error::Could not push the generated files"
+              exit 1
+            fi
+
+            echo "::warning::$GITHUB_REF_NAME moved during attempt $attempt of $max_attempts, rebuilding"
+            git reset --hard FETCH_HEAD
+            (cd src && pnpm install)
+            if (cd src && pnpm run lint); then lint_outcome=success; else lint_outcome=failure; fi
+            (cd src && pnpm run lint:fix)
+            (cd src && pnpm run build)
+            git add .
+            if git diff --cached --quiet; then
+              exit 0
+            fi
+          done
