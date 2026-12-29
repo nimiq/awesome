@@ -55,8 +55,8 @@
           "teamMembers": [],
           "xAccount": "investorphem",
           "launch": {
-            "status": "unavailable",
-            "reason": "HTTP 402"
+            "status": "reachable",
+            "reason": "HTTP 200"
           }
         }
       ]
@@ -1307,7 +1307,14 @@
       "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/julien59247787-validator-swipe.svg",
       "featured": false,
       "media": {
-        "wide": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/nimiq-validator-swipe/wide.png"
+        "description": "Validator Swipe helps you choose a Nimiq validator and stake your NIM from Nimiq Pay.\n\nSwipe through the network's validators, one card at a time. Each card shows uptime, reliability, reward rate, fee and total stake. When a figure is not available, it stays blank. Star the ones you like to compare them in your favorites. Browsing and starring never send a transaction.\n\nWhen you are ready, enter an amount and delegate. Nimiq Pay asks you to confirm each transaction. Your stake stays tied to your own address: the validator never holds your NIM, and neither does the app.\n\nUnstaking takes three steps, and the app guides you through them: unstake, finish unstaking once the 12 to 24 hour lock is over, then claim your funds. During the lock, the app shows the block at which your NIM unlock. To move to another validator, unstake first, then choose the new one once the lock is over.\n\nAvailable in 11 languages: English, French, Spanish, German, Portuguese, Russian, Turkish, Arabic, Chinese, Japanese and Korean. The code is open source.",
+        "wide": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/nimiq-validator-swipe/wide.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/nimiq-validator-swipe/screenshot-1.png",
+          "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/nimiq-validator-swipe/screenshot-2.png",
+          "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/nimiq-validator-swipe/screenshot-3.png",
+          "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/nimiq-validator-swipe/screenshot-4.png"
+        ]
       },
       "id": "nimiq/validator-swipe",
       "type": "nimiq",
@@ -10487,7 +10494,7 @@
       "source": "https://github.com/adam21426384/Deal-Jar.git",
       "developer": "@adam21426384",
       "featured": false,
-      "availability": "unconfirmed",
+      "availability": "reachable",
       "submissions": [
         {
           "id": "cycle3/adam21426384",
@@ -10515,8 +10522,8 @@
           "teamMembers": [],
           "xAccount": "bylinespace",
           "launch": {
-            "status": "unconfirmed",
-            "reason": "HTTP 429"
+            "status": "reachable",
+            "reason": "HTTP 200"
           }
         }
       ]
@@ -10648,7 +10655,7 @@
           "xAccount": "IamAlikeX",
           "launch": {
             "status": "unconfirmed",
-            "reason": "HTTP 429"
+            "reason": "HTTP 503"
           }
         }
       ]
@@ -10755,7 +10762,7 @@
       "source": "https://github.com/oadeniran/gaze-pm",
       "developer": "@Ayo165",
       "featured": false,
-      "availability": "reachable",
+      "availability": "unconfirmed",
       "submissions": [
         {
           "id": "cycle3/ayo165",
@@ -10787,9 +10794,8 @@
           ],
           "xAccount": null,
           "launch": {
-            "status": "reachable",
-            "reason": "Previously reachable; latest check inconclusive",
-            "stale": true
+            "status": "unconfirmed",
+            "reason": "HTTP 503"
           }
         }
       ]
