@@ -9582,7 +9582,7 @@
       "source": "https://github.com/Spagero763/tandem",
       "developer": "@Spagero763",
       "featured": false,
-      "availability": "unavailable",
+      "availability": "reachable",
       "submissions": [
         {
           "id": "cycle2/spagero763",
@@ -9609,8 +9609,8 @@
           "teamMembers": [],
           "xAccount": "Spagero71",
           "launch": {
-            "status": "unavailable",
-            "reason": "HTTP 402"
+            "status": "reachable",
+            "reason": "HTTP 200"
           }
         }
       ]
