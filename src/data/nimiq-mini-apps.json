@@ -241,12 +241,24 @@
     "name": "Nimiq Space",
     "url": "https://nimiq.space",
     "type": "nimiq",
-    "category": "Social",
-    "description": "Social-first multiplayer sandbox, build, create, earn.",
+    "category": "Games",
+    "description": "Play, build and hang out together in one shared world.",
     "logo": "./assets/mini-apps/harlski-nimiq-space.svg",
     "source": "https://github.com/harlski/nspace",
     "developer": "@harlski",
-    "featured": false
+    "featured": false,
+    "media": {
+      "description": "Nimiq Space is a shared world where you can see who else is here right now.\n\nPlay games alone or with others, go for the high score, or watch and cheer. Chat with the people around you, build rooms of your own out of blocks, and visit what others have made.\n\nIt is open source and grows with what its players ask for.",
+      "cover": "./assets/mini-apps/nimiq-nimiq-space/cover.webp",
+      "wide": "./assets/mini-apps/nimiq-nimiq-space/wide.webp",
+      "screenshots": [
+        "./assets/mini-apps/nimiq-nimiq-space/screenshot-1.webp",
+        "./assets/mini-apps/nimiq-nimiq-space/screenshot-2.webp",
+        "./assets/mini-apps/nimiq-nimiq-space/screenshot-3.webp",
+        "./assets/mini-apps/nimiq-nimiq-space/screenshot-4.webp",
+        "./assets/mini-apps/nimiq-nimiq-space/screenshot-5.webp"
+      ]
+    }
   },
   {
     "name": "NimJump",
