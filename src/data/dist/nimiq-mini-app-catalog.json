@@ -9118,7 +9118,7 @@
       "source": "https://github.com/crackedstudio/Terreno",
       "developer": "@Samuel1-ona",
       "featured": false,
-      "availability": "unavailable",
+      "availability": "reachable",
       "submissions": [
         {
           "id": "cycle2/samuel1-ona",
@@ -9146,8 +9146,8 @@
           ],
           "xAccount": "PlayTerreno",
           "launch": {
-            "status": "unavailable",
-            "reason": "HTTP 402"
+            "status": "reachable",
+            "reason": "HTTP 200"
           }
         }
       ]
@@ -9376,7 +9376,7 @@
           "xAccount": "shreyyyshth",
           "launch": {
             "status": "unconfirmed",
-            "reason": "HTTP 503"
+            "reason": "HTTP 429"
           }
         }
       ]
@@ -10762,7 +10762,7 @@
       "source": "https://github.com/oadeniran/gaze-pm",
       "developer": "@Ayo165",
       "featured": false,
-      "availability": "unconfirmed",
+      "availability": "reachable",
       "submissions": [
         {
           "id": "cycle3/ayo165",
@@ -10794,8 +10794,8 @@
           ],
           "xAccount": null,
           "launch": {
-            "status": "unconfirmed",
-            "reason": "HTTP 503"
+            "status": "reachable",
+            "reason": "HTTP 200"
           }
         }
       ]
