@@ -2906,7 +2906,7 @@
       "source": "https://github.com/louissarvin/Kado",
       "developer": "@louissarvin",
       "featured": false,
-      "availability": "reachable",
+      "availability": "unavailable",
       "submissions": [
         {
           "id": "cycle1/louissarvin",
@@ -2934,8 +2934,8 @@
           ],
           "xAccount": "bappeettt",
           "launch": {
-            "status": "reachable",
-            "reason": "HTTP 200"
+            "status": "unavailable",
+            "reason": "HTTP 404"
           }
         }
       ]
@@ -3585,7 +3585,7 @@
       "source": "https://github.com/nimrid/Bardtale-AI",
       "developer": "@nimrid",
       "featured": false,
-      "availability": "reachable",
+      "availability": "unavailable",
       "submissions": [
         {
           "id": "cycle1/nimrid",
@@ -3613,8 +3613,8 @@
           "teamMembers": [],
           "xAccount": null,
           "launch": {
-            "status": "reachable",
-            "reason": "HTTP 200"
+            "status": "unavailable",
+            "reason": "HTTP 404"
           }
         }
       ]
@@ -9347,7 +9347,7 @@
       "source": "https://github.com/shreshth006/NimReturn",
       "developer": "@shreshth006",
       "featured": false,
-      "availability": "unconfirmed",
+      "availability": "reachable",
       "submissions": [
         {
           "id": "cycle2/shreshth006",
@@ -9375,8 +9375,8 @@
           "teamMembers": [],
           "xAccount": "shreyyyshth",
           "launch": {
-            "status": "unconfirmed",
-            "reason": "HTTP 429"
+            "status": "reachable",
+            "reason": "HTTP 200"
           }
         }
       ]
